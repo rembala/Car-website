@@ -1,0 +1,6 @@
+@SampleReactApplication.Server_HostAddress = http://localhost:5069
+
+GET {{SampleReactApplication.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

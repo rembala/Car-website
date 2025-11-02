@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "samplereactapplication.client", "samplereactapplication.client\samplereactapplication.client.esproj", "{AC43C200-5FAF-34BA-6180-13B7B429D468}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleReactApplication.Server", "SampleReactApplication.Server\SampleReactApplication.Server.csproj", "{9C1F16FD-865F-4058-B0E4-3E5EBCBCCEE7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC43C200-5FAF-34BA-6180-13B7B429D468}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC43C200-5FAF-34BA-6180-13B7B429D468}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC43C200-5FAF-34BA-6180-13B7B429D468}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{AC43C200-5FAF-34BA-6180-13B7B429D468}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC43C200-5FAF-34BA-6180-13B7B429D468}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC43C200-5FAF-34BA-6180-13B7B429D468}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{9C1F16FD-865F-4058-B0E4-3E5EBCBCCEE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C1F16FD-865F-4058-B0E4-3E5EBCBCCEE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C1F16FD-865F-4058-B0E4-3E5EBCBCCEE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C1F16FD-865F-4058-B0E4-3E5EBCBCCEE7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4C132823-58AE-4AFA-8D4C-749BFAB0016E}
+	EndGlobalSection
+EndGlobal
