@@ -22,4 +22,11 @@
     </ProjectReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="UsersService.Infrastructure\" />
+    <Folder Include="UsersService.Domain\" />
+    <Folder Include="UsersService.Application\" />
+    <Folder Include="UsersService.Api\" />
+  </ItemGroup>
+
 </Project>
